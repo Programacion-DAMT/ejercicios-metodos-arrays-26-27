@@ -3,13 +3,14 @@ package ejercicio02;
 public class Metodos {
 
 	static int maximo(int a, int b) {
-		
-		return 0;
+		if (a > b) {
+			return a;
+		}
+		return b;
 	}
 	
 	static int minimo(int a, int b) {
-		
-		return 0;
+		return a < b ? a : b;
 	}
 
 }
