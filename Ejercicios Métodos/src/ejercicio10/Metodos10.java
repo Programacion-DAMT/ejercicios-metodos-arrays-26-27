@@ -4,7 +4,7 @@ import ejercicio03.Metodos03;
 
 public class Metodos10 {
 
-	static boolean esEntero(String numero) {
+	public static boolean esEntero(String numero) {
 		if (!numero.startsWith("+") && !numero.startsWith("-") 
 				&& !Metodos03.esDigito(numero.charAt(0))
 				|| (numero.equals("+") || numero.equals("-"))) {
